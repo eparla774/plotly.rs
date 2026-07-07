@@ -12,7 +12,7 @@ keywords = ["plotly", "static", "image", "export", "webdriver"]
 exclude = ["target/*"]
 
 [features]
-webdriver_download = []
+webdriver_download = ["dep:webdriver-downloader"]
 geckodriver = []
 chromedriver = []
 # This is used for enabling extra debugging messages and debugging functionality
@@ -41,7 +41,7 @@ tokio = { version = "1", features = ["full"] }
 anyhow = "1.0"
 dirs = "7.0"
 zip = "9.4"
-webdriver-downloader = "0.19"
+webdriver-downloader = { version = "0.19", optional = true }
 
 # Needed for docs.rs to build the documentation
 [package.metadata.docs.rs]
